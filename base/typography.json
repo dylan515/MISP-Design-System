@@ -1,0 +1,59 @@
+{
+  "_comment": "This file was generated automatically by Supernova.io and should not be changed manually. To modify the format or content of this file, please contact your design system team.",
+  "typography": {
+    "regular": {
+      "text-1-regular": {
+        "value": "400 12px/150% Microsoft YaHei",
+        "type": "typography",
+        "description": "12"
+      },
+      "text-2-regular": {
+        "value": "400 14px/150% Microsoft YaHei",
+        "type": "typography",
+        "description": "14"
+      },
+      "text-3-regular": {
+        "value": "400 16px/150% Microsoft YaHei",
+        "type": "typography",
+        "description": "16"
+      },
+      "text-4-regular": {
+        "value": "400 20px/150% Microsoft YaHei",
+        "type": "typography",
+        "description": "20"
+      },
+      "text-5-regular": {
+        "value": "400 24px/32px Microsoft YaHei",
+        "type": "typography",
+        "description": "24"
+      }
+    },
+    "bold": {
+      "text-1-bold": {
+        "value": "700 12px/150% Microsoft YaHei",
+        "type": "typography",
+        "description": "12"
+      },
+      "text-2-bold": {
+        "value": "700 14px/150% Microsoft YaHei",
+        "type": "typography",
+        "description": "14"
+      },
+      "text-3-bold": {
+        "value": "700 16px/150% Microsoft YaHei",
+        "type": "typography",
+        "description": "16"
+      },
+      "text-4-bold": {
+        "value": "700 20px/150% Microsoft YaHei",
+        "type": "typography",
+        "description": "20"
+      },
+      "text-5-bold": {
+        "value": "700 24px/150% Microsoft YaHei",
+        "type": "typography",
+        "description": "24"
+      }
+    }
+  }
+}
